@@ -4,6 +4,17 @@
 /checkpoints/
 /wandb/
 /mlruns/
+/logs/
+
+# Local model payloads and resumable-download state (keep configs/READMEs)
+/weights/**/*.safetensors
+/weights/**/*.bin
+/weights/**/*.pt
+/weights/**/*.pth
+/weights/**/.cache/
+**/*.chunks/
+**/*.dl
+**/*.part
 
 # Python environments and caches
 .venv/
@@ -17,4 +28,3 @@ __pycache__/
 Thumbs.db
 .idea/
 .vscode/
-
